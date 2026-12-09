@@ -12,4 +12,4 @@ This account represents a private homelab environment operated for learning, tes
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
-Prodly created with GPRM ( https://gprm.itsvg.in )
+Proudly created with GPRM ( https://gprm.itsvg.in )
