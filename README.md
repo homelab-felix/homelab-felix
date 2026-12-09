@@ -1,4 +1,4 @@
-# 💫 About Me:
+# ⚙️ About the Homelab:
 This account represents a private homelab environment operated for learning, testing, experimentation, and personal projects.<br>It is not a commercial business, does not provide production services, and is not operated for profit or revenue generation.<br><br>Software we use:<br>  - ProxCenter (We are very happy with the software)<br><br>Disclosure:<br>  - We have received a complimentary ProxCenter Enterprise license.<br>  - ProxCenter is a registered trademark.<br>  - All product references are intended to accurately represent the official product.
 
 
