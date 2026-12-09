@@ -12,7 +12,4 @@ This account represents a private homelab environment operated for learning, tes
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
-[![](https://komarev.com/ghpvc/?username=homelab-felix&icon=0&color=0)](https://visitcount.itsvg.in)
-
----
 Prodly created with GPRM ( https://gprm.itsvg.in )
